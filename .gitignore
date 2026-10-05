@@ -1,0 +1,107 @@
+########################################################################
+# Based on the World Bank DIME/DECDI .gitignore template, version 2.1
+########################################################################
+
+# Ignore everything by default; explicitly include permitted repository files.
+*
+
+# GitHub and repository configuration
+!.gitignore
+!.gitattributes
+!/**/*.gitkeep
+
+# Documentation and licensing
+!README.md
+!AGENTS.md
+!CONTRIBUTING.md
+!LICENSE*
+!CITATION.cff
+
+# Reproot configuration
+!reproot*.yaml
+
+# Allow traversal into directories
+!*/
+
+# Stata
+!/**/*.do
+!/**/*.ado
+!/**/*.sthlp
+!/**/*.smcl
+
+# R
+!/**/*.R
+!/**/*.Rmd
+!/**/*.Rproj
+!/**/*.qmd
+.Rproj.user/
+
+# R dependency lockfile; do not commit the local package library
+!renv.lock
+!renv/activate.R
+!renv/settings.json
+renv/library/
+renv/staging/
+renv/python/
+
+# LaTeX
+!/**/*.tex
+!/**/*.bib
+
+# Python
+!/**/*.py
+!/**/*.ipynb
+!/**/requirements.txt
+!/**/Pipfile
+!/**/Pipfile.lock
+.ipynb_checkpoints/
+
+# Other code and supporting files
+!/**/*.m
+!/**/*.md
+!/**/*.jl
+!/**/*.css
+!/**/*.js
+!/**/*.sh
+
+# YAML files may contain credentials. Un-comment only after review.
+#!/**/*.yml
+#!/**/*.yaml
+
+# Generated outputs explicitly allowed in Output or OUTPUT directories
+!/**/[Oo]utput/**/*.txt
+!/**/[Oo]utput/**/*.csv
+!/**/[Oo]utput/**/*.xml
+!/**/[Oo]utput/**/*.eps
+!/**/[Oo]utput/**/*.svg
+!/**/[Oo]utput/**/*.png
+!/**/[Oo]utput/**/*.pdf
+
+# Explicitly keep selected transparent project CSV files.
+# Narrow these rules if any CSV contains restricted or licensed data.
+!/DATA/master.csv
+!/DATA/OOP-C-panel.csv
+!/DATA/Delta-OOP-CountryLevel.csv
+
+# Research materials intended for repository documentation
+!/MATERIAL/**/*.pdf
+
+# Credentials and secrets
+password.*
+passwords.*
+password/
+passwords/
+token.*
+tokens.*
+token/
+tokens/
+.env
+.env.*
+
+# Local and temporary artifacts
+.DS_Store
+Thumbs.db
+*.log
+*.tmp
+*.bak
+~$*
