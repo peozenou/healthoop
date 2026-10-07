@@ -1,0 +1,1 @@
+Read the brief note and oversight deck first, then the full proposal. Setup guide and repository starter provide handholding. No raw data included. Protocol and code starter only; survey provenance and configuration approvals remain open. Remote repository not created.

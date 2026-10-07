@@ -1,0 +1,27 @@
+# Data, outputs and local secrets must never be tracked
+*.xlsx
+*.xls
+*.dta
+*.parquet
+*.csv
+*.pdf
+*.docx
+*.pptx
+*.png
+*.jpg
+*.zip
+.env
+.env.*
+!.env.example
+config/local*
+CLAUDE.local.md
+.venv/
+__pycache__/
+.pytest_cache/
+*.log
+*.aux
+*.out
+data/
+outputs/
+# Explicit reviewed metadata exception
+!metadata/variable-strategy-map.csv

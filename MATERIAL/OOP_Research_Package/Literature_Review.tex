@@ -1,0 +1,83 @@
+\documentclass[11pt]{article}
+\usepackage[margin=0.8in]{geometry}
+\usepackage{amsmath,amssymb,hyperref}
+\usepackage[T1]{fontenc}
+\usepackage[utf8]{inputenc}
+\usepackage{lmodern}
+\setlength{\parskip}{6pt}
+\setlength{\parindent}{0pt}
+\title{Literature Review and Design Implications}
+\author{Revised draft for discussion}
+\date{October 7, 2026}
+\begin{document}
+\maketitle
+\section*{Scope and search record}
+Targeted critical review, October 7, 2026. Strands: OOP welfare, financing transition, LMDI, spending elasticities, dynamic panels and forecast evaluation. Sources: publisher, author/institutional, WHO/UNSD and authoritative bibliographic records. Academic script ran but OpenAlex returned HTTP 403; no complete API or citation-network coverage is claimed.
+
+This is not systematic or proof of uniqueness. Some studies were assessed at abstract/metadata level; full methods reading and citation chaining remain protocol tasks. Unverified original references are not evidence.
+
+\section*{1. Household welfare}
+Wagstaff, Eozenou and Smitz (2020) compares OOP measures across 146 countries; dispersion/risk measures are weakly related to macro indicators, and incidence depends on income versus consumption denominators. Implication: mean OOP decomposition cannot replace household risk; distinguish national accounts and survey welfare. [Stocktake]
+
+Xu et al. (2003) identifies payment-requiring services, low capacity and lack of prepayment as catastrophic-spending preconditions. Its subsistence-based 40\% differs from revised hardship. Implication: lower spending can reflect limited access; interpret with coverage. [Xu]
+
+Wagstaff et al. (2018) uses quality-screened surveys and examines associations with GDP, health intensity and financing channels. Macro--micro correlation is not new or causal. Revised outcomes, attribution and provenance distinguish the proposal. [Catastrophic]
+
+Revised WHO hardship uses positive OOP above 40\% of discretionary budget relative to societal poverty. Poverty partly enters the outcome; controls can introduce mechanical relationships. Record survey date, PPP and denominator. [Hardship; UNSD]
+
+\section*{2. Transition and behavior}
+Fan and Savedoff separate growth from composition and associates OOP share with revenue capacity. Retain fiscal context, but do not label share changes policy-driven without evidence. Growth is not pooling. [Transition]
+
+Baltagi et al. permits heterogeneity, persistence and dependence. Total-spending elasticities do not transfer to OOP/hardship; the identity's GDP factor is not a behavioral elasticity. Fixed effects need common-factor sensitivities. [Baltagi]
+
+Gerdtham--Lothgren and Casas et al. motivate nonstationarity/cointegration and time-varying-slope diagnostics, not complex defaults for sparse surveys. [Gerdtham; Casas]
+
+\section*{3. Decomposition and gap}
+Ang--Liu and Ang provide perfect-decomposition and implementation foundations. Specify variant, zeros, currency and aggregation; closure is not measurement accuracy. [Ang2001; Ang2005; Ang2015]
+
+Kou, Dou and Arai apply LMDI to Japanese hospital costs. Method novelty is limited, but global OOP and household-welfare linkage differ. [Kou]
+
+Provisional gap: integrated global dual-lens attribution with revised survey-year hardship, reconciliation and vintage-aware forecasts. Uniqueness was not established. Search nearest neighbours and citation chains before submission.
+
+\section*{4. Forecasting and implications}
+PMG imposes common long-run slopes and heterogeneous short-run dynamics; it needs justification and adequate time length, not automatic use for sparse hardship. [PMG]
+
+Hyndman--Koehler motivates training-scaled MASE, zero-scale flags, level errors and calibration. Honest information-set evaluation matters more than complexity. [MASE]
+
+Design changes: narrow novelty; distinguish levels/shares/hardship/coverage; formalize units and welfare definitions; separate dependent regressions; replace unstable shares; verify provenance; test common shocks/missingness; gate forecasts on chronology/vintages; separate diagnostics from causality.
+
+\section*{References and source notes}
+[Stocktake] Wagstaff, A., P. Eozenou and M. Smitz (2020). Out-of-Pocket Expenditures on Health: A Global Stocktake. World Bank Research Observer 35(2):123--157. \url{https://doi.org/10.1093/wbro/lkz009}
+
+[Transition] Fan, V. and W. Savedoff (2014). The Health Financing Transition: A Conceptual Framework and Empirical Evidence. CGD Working Paper 358. \url{https://www.cgdev.org/publication/health-financing-transition-conceptual-framework-and-empirical-evidence-working-paper}
+
+[Xu] Xu, K., et al. (2003). Household catastrophic health expenditure: a multicountry analysis. Lancet 362:111--117. \url{https://doi.org/10.1016/S0140-6736(03)13861-5}
+
+[Catastrophic] Wagstaff, A., et al. (2018). Progress on catastrophic health spending in 133 countries: a retrospective observational study. Lancet Global Health 6:e169--e179. \url{https://doi.org/10.1016/S2214-109X(17)30429-1}
+
+[Ang2001] Ang, B. W. and F. L. Liu (2001). A new energy decomposition method: perfect in decomposition and consistent in aggregation. Energy 26(6):537--548. \url{https://doi.org/10.1016/S0360-5442(01)00022-6}
+
+[Ang2005] Ang, B. W. (2005). The LMDI approach to decomposition analysis: a practical guide. Energy Policy 33(7):867--871. \url{https://doi.org/10.1016/j.enpol.2003.10.010}
+
+[Ang2015] Ang, B. W. (2015). LMDI decomposition approach: A guide for implementation. Energy Policy 86:233--238. \url{https://doi.org/10.1016/j.enpol.2015.07.007}
+
+[Baltagi] Baltagi, B. H., R. Lagravinese, F. Moscone and E. Tosetti (2017). Health Care Expenditure and Income: A Global Perspective. Health Economics 26(7):863--874. \url{https://doi.org/10.1002/hec.3424}
+
+[Casas] Casas, I., J. Gao, B. Peng and S. Xie (2021). Time-varying income elasticities of healthcare expenditure for the OECD and Eurozone. Journal of Applied Econometrics 36(3):328--345. \url{https://doi.org/10.1002/jae.2809}
+
+[Gerdtham] Gerdtham, U. G. and M. Lothgren (2000). On stationarity and cointegration of international health expenditure and GDP. Journal of Health Economics 19(4):461--475. \url{https://www.ehl.lu.se/ulf-gerdtham/publikation/8f566cae-71ab-424e-8b3a-c1690334fc4d}
+
+[PMG] Pesaran, M. H., Y. Shin and R. P. Smith (1999). Pooled Mean Group Estimation of Dynamic Heterogeneous Panels. JASA 94:621--634. \url{https://www.jstor.org/stable/2670182}
+
+[MASE] Hyndman, R. J. and A. B. Koehler (2006). Another look at measures of forecast accuracy. International Journal of Forecasting 22(4):679--688. \url{https://doi.org/10.1016/j.ijforecast.2006.03.001}
+
+[Kou] Kou, K., Y. Dou and I. Arai (2024). Analysis of the Forces Driving Public Hospitals' Operating Costs Using LMDI Decomposition: The Case of Japan. Sustainability 16(2):853. \url{https://doi.org/10.3390/su16020853}
+
+[GHED] WHO. Global Health Expenditure Database, December 2025 update. Accessed October 7, 2026. \url{https://apps.who.int/nha/database/}
+
+[Hardship] WHO. Financial hardship in health and components: SDG 3.8.2, 2025 definition. Indicator metadata registry. Accessed October 7, 2026. \url{https://www.who.int/data/gho/indicator-metadata-registry/imr-details/376}
+
+[UNSD] UNSD. SDG indicator 3.8.2 metadata, updated December 12, 2025. \url{https://unstats.un.org/sdgs/metadata/files/Metadata-03-08-02.pdf}
+
+Internal sources: attached proposal and note; hfgsg-master.xlsx Data and Codebook; HFGSG metadata guide; February 2026 decomposition correspondence; October 2026 GitHub migration and AI memory training; WBG approved-tools guidance. Audit counts are computed feasibility diagnostics, not estimation results.
+\end{document}

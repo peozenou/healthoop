@@ -1,0 +1,25 @@
+concept,variables,strategy_and_caveat
+Panel key,wbcode; year,Exact economy-year join. Exclude aggregate codes with steward-approved country list.
+OOP total,oop_lcu,"Million current LCU; HF.3. ×1,000,000 for currency units."
+CHE total,che_lcu,Million current LCU; matched GHED vintage.
+GDP total,ngdp_lcu_ghed,Million current LCU; primary identity denominator.
+Population,pop_ghed,"Thousands of persons. ×1,000, not ×1,000,000."
+Price basis,gdp_deflator_ghed,GDP price index 2018=100. Deflate nominal per capita by index/100.
+Household resources,consumption_lcu_ghed,"Truncated unit label. Median ratio to WDI billions is 1,000, consistent with million LCU; confirm before release."
+Consumption sensitivity,consumption_lcu,"WDI household/NPISH consumption in billions current LCU; ×1,000 to compare with millions."
+Financing share,oopche,Percent CHE; divide by 100 and compare with oop_lcu/che_lcu.
+Health intensity,chegdp,Percent GDP; divide by 100 and compare with che_lcu/ngdp_lcu_ghed.
+Nominal cross-check,ooppc_usd,"Current US$ per capita, not real OOP."
+Hardship primary,fh40_uhc,"Verify full definition, scale, survey ID and observed/modelled status."
+Hardship components,fh40_impov_uhc; fh40_large_uhc,Impoverishing and large non-impoverishing components; verify sum to total.
+Nested poverty components,fh40_further_uhc; fh40_pushed_uhc,Nested within impoverishment; do not add twice.
+Legacy sensitivities,cata10_gmr; cata25_gmr,Legacy thresholds; never splice with revised hardship.
+Service coverage,uhc_index_who,"Overall UHC SCI, not direct unmet need."
+Coverage quality,uhc_index_avail_who,Primary-data availability; truncated label requires full definition.
+Fiscal context,revgdp_imf; expgdp_imf; grossdebtgdp_imf,General-government percentages; verify series-specific status.
+Public/external financing,domphegdp; dompheche; extche,Different denominators. OOP already belongs to domestic private expenditure.
+Comparable resources,cgdpc_ppp,Constant 2021 international dollars; separate from real-LCU identity.
+Poverty/inequality,pov_hc_300_pip; soc_pov_rate_pip; gini_pip,"Verify survey year, PPP and welfare concept; poverty partly enters hardship construction."
+Heterogeneity,income; wbregion; region_lmi; fragile,Freeze baseline groups and verify fragility reference year.
+Demographics,pop_ageold; pop_urb_share,Verify scales; prespecify parsimonious controls.
+Blocked field,util_outp_ihme,"Name suggests utilization, label says outpatient cost. Exclude pending correction."

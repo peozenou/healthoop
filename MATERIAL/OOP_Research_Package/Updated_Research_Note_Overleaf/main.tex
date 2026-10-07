@@ -1,0 +1,75 @@
+\documentclass[11pt]{article}
+\usepackage[margin=0.8in]{geometry}
+\usepackage{amsmath,amssymb,hyperref}
+\usepackage[T1]{fontenc}
+\usepackage[utf8]{inputenc}
+\usepackage{lmodern}
+\setlength{\parskip}{6pt}
+\setlength{\parindent}{0pt}
+\title{Understanding OOP Dynamics: Research Note}
+\author{Revised draft for discussion}
+\date{October 7, 2026}
+\begin{document}
+\maketitle
+\section*{Core proposition}
+Explain GDP-deflated OOP change before interpreting protection. Historical accounting is the core; survey-year hardship and coverage supply welfare interpretation; forecasts are gated. This revision preserves the attached note's historical-first scope.
+
+\section*{1. Motivation and contribution}
+The financing transition combines rising spending with declining OOP share, but neither implies lower absolute payments or hardship. Mean spending, dispersion and protection differ. The project links accounting to household outcomes without equating them. [Transition; Stocktake]
+
+Proposed contribution: global dual-lens attribution with revised hardship and explicit units/vintages/aggregation. LMDI and macro--micro comparisons already exist; novelty rests on the combined application and findings, subject to further review. [Ang2001; Kou]
+
+\section*{2. Framework}
+Define q=O/(ND), g=Y/(ND), a=O/C, c=C/Y, s=O/H and h=H/Y. Then q=a $\times$ c $\times$ g=s $\times$ h $\times$ g and a $\times$ c=s $\times$ h. Never add the lenses or include all four share logs in one regression.
+
+For positive endpoints, Cx=L(q1,q0) log(x1/x0). Contributions close to observed change. Report log points and 100 $\times$ Cx/q0, not unstable shares of near-zero net change. Compare chained and endpoint methods. Zeros require a reviewed alternative. [Ang2005; Ang2015]
+
+\section*{3. Data and strategy}
+Inspected workbook: 15,478 rows, 1,417 columns, 218 economy codes; Codebook: 1,356 entries. Proposed window 2000--2023; raw OOP--hardship matching yields 969 country-years across 155 codes before screening. These are feasibility diagnostics, not findings. [HFGSG audit]
+
+Use oop\_lcu, che\_lcu, ngdp\_lcu\_ghed, pop\_ghed and gdp\_deflator\_ghed. Million-LCU totals divided by thousand-person population require $\times$1,000. Household-resource results need confirmation of consumption\_lcu\_ghed units; WDI consumption\_lcu is billions. [Codebook]
+
+Primary hardship fh40\_uhc requires scale and survey-provenance verification. Revised hardship is positive OOP exceeding 40\% of discretionary budget relative to the societal poverty line. Components and legacy thresholds remain separate. [Hardship; UNSD]
+
+Estimate separate financing/resource models on observed country--survey-year records with country/calendar effects and prespecified controls. Annualize comparable-round hardship changes and log contributions by survey gap. If total OOP change enters, omit the resource contribution. Cluster by country and inspect dependence, influence, gaps and breaks.
+
+These are associations, not causal reform effects. Poverty partly enters hardship construction; coverage may be endogenous. Show nested models. The master alone cannot identify forgone care, distributions or reform effects. [Stocktake; Baltagi]
+
+\section*{4. Oversight and implementation}
+Interpret SCI alongside hardship, not as direct unmet need. OOP decline with weak coverage is an access warning; OOP growth with falling share may reflect resources, but hardship still matters. Diagnostics guide pooling, benefits, purchasing and fiscal investigation. [Xu; Catastrophic]
+
+Primary group summaries: equal-country log contributions, frozen baseline groups and common sample. Population-weighting sensitivity requires explicit weights; changing weights require a composition term and monetary aggregation common currency.
+
+Gates: protocol $\rightarrow$ unit/provenance audit $\rightarrow$ decomposition $\rightarrow$ survey linkage $\rightarrow$ forecast evaluation $\rightarrow$ policy clearance. Without provenance, postpone inferential linkage; without vintages, label tests revised-data pseudo-out-of-sample.
+
+Forecast coherent components/direct OOP against last-observation, drift and fixed-share benchmarks with chronological one/three-year tests. Fit preprocessing within origins; preserve covariance and report MAE/RMSE/MASE/calibration. Scenarios are conditional projections. [MASE]
+
+Use a World Bank GitHub code clone, approved data storage, VS Code, shared agent instructions and task skills. Humans approve decisions and merges. Confirm AI/Overleaf configurations; private GitHub does not authorize confidential data. [Internal migration guide; WBG approved-tools guidance]
+
+\section*{References and source notes}
+[Stocktake] Wagstaff, A., P. Eozenou and M. Smitz (2020). Out-of-Pocket Expenditures on Health: A Global Stocktake. World Bank Research Observer 35(2):123--157. \url{https://doi.org/10.1093/wbro/lkz009}
+
+[Transition] Fan, V. and W. Savedoff (2014). The Health Financing Transition: A Conceptual Framework and Empirical Evidence. CGD Working Paper 358. \url{https://www.cgdev.org/publication/health-financing-transition-conceptual-framework-and-empirical-evidence-working-paper}
+
+[Xu] Xu, K., et al. (2003). Household catastrophic health expenditure: a multicountry analysis. Lancet 362:111--117. \url{https://doi.org/10.1016/S0140-6736(03)13861-5}
+
+[Catastrophic] Wagstaff, A., et al. (2018). Progress on catastrophic health spending in 133 countries: a retrospective observational study. Lancet Global Health 6:e169--e179. \url{https://doi.org/10.1016/S2214-109X(17)30429-1}
+
+[Ang2001] Ang, B. W. and F. L. Liu (2001). A new energy decomposition method: perfect in decomposition and consistent in aggregation. Energy 26(6):537--548. \url{https://doi.org/10.1016/S0360-5442(01)00022-6}
+
+[Ang2005] Ang, B. W. (2005). The LMDI approach to decomposition analysis: a practical guide. Energy Policy 33(7):867--871. \url{https://doi.org/10.1016/j.enpol.2003.10.010}
+
+[Ang2015] Ang, B. W. (2015). LMDI decomposition approach: A guide for implementation. Energy Policy 86:233--238. \url{https://doi.org/10.1016/j.enpol.2015.07.007}
+
+[Baltagi] Baltagi, B. H., R. Lagravinese, F. Moscone and E. Tosetti (2017). Health Care Expenditure and Income: A Global Perspective. Health Economics 26(7):863--874. \url{https://doi.org/10.1002/hec.3424}
+
+[MASE] Hyndman, R. J. and A. B. Koehler (2006). Another look at measures of forecast accuracy. International Journal of Forecasting 22(4):679--688. \url{https://doi.org/10.1016/j.ijforecast.2006.03.001}
+
+[Kou] Kou, K., Y. Dou and I. Arai (2024). Analysis of the Forces Driving Public Hospitals' Operating Costs Using LMDI Decomposition: The Case of Japan. Sustainability 16(2):853. \url{https://doi.org/10.3390/su16020853}
+
+[Hardship] WHO. Financial hardship in health and components: SDG 3.8.2, 2025 definition. Indicator metadata registry. Accessed October 7, 2026. \url{https://www.who.int/data/gho/indicator-metadata-registry/imr-details/376}
+
+[UNSD] UNSD. SDG indicator 3.8.2 metadata, updated December 12, 2025. \url{https://unstats.un.org/sdgs/metadata/files/Metadata-03-08-02.pdf}
+
+Internal sources: attached proposal and note; hfgsg-master.xlsx Data and Codebook; HFGSG metadata guide; February 2026 decomposition correspondence; October 2026 GitHub migration and AI memory training; WBG approved-tools guidance. Audit counts are computed feasibility diagnostics, not estimation results.
+\end{document}

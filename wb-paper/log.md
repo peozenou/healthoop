@@ -2,7 +2,7 @@
 
 | Section | Status | Last AI action | Human-touched |
 |---|---|---|---|
-| Results | human-only | 2026-10-07 setup inspection; no manuscript edits | yes |
+| Results | ai-draft | 2026-10-07 claim-first opening A selected; evidence holds retained; source manuscript unchanged | no |
 
 ## Entries
 
@@ -126,3 +126,145 @@
 - Output: selection recorded in this ledger only; profile and guides remain unwritten; manuscript unchanged. Explicit save authorization remains pending.
 - Section status after: human-only, human-touched: yes.
 - Git: uncommitted pending explicit authorization.
+
+### 2026-10-07 - wb-paper-setup - setup - approved profile and guides
+- Inputs: confirmed setup summary, author interview answers, selected full guide set B, extracted manuscript and table evidence, stock guide briefs, and econ-write baseline.
+- Options offered: write the confirmed profile and guides now, or keep them unsaved for further changes.
+- Human chose: "write them" (verbatim), authorizing file creation.
+- Action: saved the confirmed profile and personalized Methods, Policy, and Writing guides; preserved unresolved positioning and numerical conflicts explicitly. No manuscript revision, analytical correction, or author-voice imitation performed.
+- Output: wb-paper/profile.md; wb-paper/guides/methods.md; wb-paper/guides/policy.md; wb-paper/guides/writing.md; updated this ledger.
+- Validation: editor diagnostics reported no errors for the five touched files; heading inventory confirms all required profile and guide sections. Git ignore check shows explicit Markdown inclusion rules for the profile and guides; no exclusion reported for the ledger. Underlying empirical calculations remain unverified.
+- Section status after: human-only, human-touched: yes; no AI Results prose produced.
+- Git convention deviation: no commit created because explicit commit authorization has not been supplied. The ledger and setup artifacts are saved but uncommitted.
+- Handoff: setup complete; offer to begin wb-paper-write with a choice of a Results outline or a provisional Results draft. Unsettled headline finding must be re-asked before any passage that requires it; disputed numbers require author flags, not silent reconciliation.
+
+### 2026-10-07 - wb-paper-write - clarify - Results drafting preflight
+- Inputs: author-selected option B; wb-paper-write/SKILL.md and drafting-protocol.md; saved profile, all three guides, and current ledger.
+- Options offered: A: outline first; B: provisional Results draft with author flags for unresolved information.
+- Human chose: "B" (verbatim). Record the choice to proceed directly toward prose rather than an outline-first pass; retain required author input and key-passage variant choices.
+- Action: checked saved setup and section status. Existing ledger and source manuscript remain unchanged apart from this entry; no AI Results prose exists to reconcile.
+- Blocking clarification: Results requires a human-stated main finding under wb-paper-write preflight. The earlier offer to use a positioning placeholder was too broad; ordinary factual gaps and disputed numbers may be flagged, but missing positioning may not be invented or replaced by a placeholder.
+- Output: correction explained in chat; ask the author for an unpolished main-finding sentence before drafting. No new manuscript or provisional draft file created.
+- Section status after: human-only, human-touched: yes.
+- Git: no commit created; explicit authorization remains absent.
+
+### 2026-10-07 - wb-paper-write - clarify - main finding skipped
+- Inputs: required main-finding clarification and author's reply.
+- Human answer: "skip" (verbatim).
+- Decision: leave the main finding unsettled. Skipping the question does not authorize inventing positioning or overriding the skill's Results preflight requirement.
+- Output: no Results prose generated; profile and source manuscript unchanged. Offer an evidence outline without a headline claim, or author-supplied positioning to resume drafting.
+- Section status after: human-only, human-touched: yes.
+- Git: no commit created; explicit authorization remains absent.
+
+### 2026-10-07 - wb-paper-write - outline - Results evidence variants
+- Inputs: user's route choice A; saved profile and Methods, Policy, and Writing guides; manuscript Results and Annex Table 6; extracted table_03.csv, table_05.csv, table_06.csv; Figure 4 (media/image7.png).
+- Options offered: A: evidence outline without choosing a headline; B: tighten existing Results while preserving claims and flagging conflicts.
+- Human chose: "A" (verbatim), selecting evidence-outline work, not a particular outline order.
+- Action: checked the owning Results passages and adjacent exhibits. Git diff for setup files showed prior assistant ledger additions, not new substantive human changes to the profile or guides. Preserved them; no reconciliation of manuscript text required.
+- New evidence flag: Figure 4 bar heights do not match Annex Table 6 magnitudes, and neither matches the spending-type range in Results prose. Frequent-versus-rare direction is concordant across the inspected figure and annex, but units, averaging, denominators, and source vintages need reconciliation before using specific magnitudes.
+- Output: two proposed paragraph plans in chat, measurement-first and spending-pattern-first, each identifying paragraph jobs and exhibits. No headline finding supplied or prose generated; no wb-paper/outline.md saved before the author's structure choice.
+- Proposed writing order: assemble comparison paragraphs and verified exhibit references first; add frequency/composition comparisons only with unresolved magnitudes flagged; write the synthesis and opening only after author-defined positioning is settled. Do not invent the main finding to fill that dependency.
+- Next decision: author selects, merges, or edits the two outline variants; then save the chosen Results outline. No variant has been selected yet.
+- Section status after: ai-outline, human-touched: no for the new proposal; existing source Results remain author-supplied and unchanged.
+- Git: no commit created; explicit authorization remains absent.
+
+### 2026-10-07 - wb-paper-write - outline - selected Results structure
+- Inputs: the two evidence-outline variants shown in chat; current profile and guides; manuscript and exhibit checks recorded in the preceding outline entry.
+- Options offered: A: measurement-first; B: spending-pattern-first; author's own combination. The question explicitly asked which order to save.
+- Human chose: "B" (verbatim), authorizing saving the spending-pattern-first outline.
+- Action: created wb-paper/outline.md with the selected five-paragraph order, evidence pointers, interpretation boundaries, writing dependencies, and unresolved checks. No additional evidence or intellectual positioning invented.
+- Output: wb-paper/outline.md and this ledger update. Profile, guides, and source manuscript unchanged. No Results prose generated.
+- Human decision: chose the outline's order; did not substantively edit AI-produced text or settle the headline finding.
+- Section status after: ai-outline, human-touched: no for the generated outline; original author-supplied Results remain unchanged.
+- Git: no commit created; explicit authorization remains absent.
+
+### 2026-10-07 - wb-paper-write - draft - Results evidence bullets
+- Inputs: selected spending-pattern-first outline; profile and guides; table_03.csv, table_05.csv, table_06.csv, table_14.csv; prior Figure 4 and manuscript comparison checks.
+- Options offered: expand the selected outline into evidence bullets, or resolve source conflicts first.
+- Human instruction: "proceed" (verbatim), interpreted as continuing to the explicitly stated evidence-bullet step, not as permission to invent the missing main finding or move to prose.
+- Action: added source-commented evidence bullets to the existing outline in the selected order, separating reported values, interpretation, connections, and author holds. Git diff showed no changes to the selected outline before this edit; preserved existing content.
+- Output: expanded wb-paper/outline.md and updated this ledger; profile, guides, analytical sources, and source manuscript unchanged.
+- Validation: six structured CSV transcription checks passed for quoted incidence values, all-country incidence direction, quoted panel drug shares, quoted panel/pooled means, Annex Table 6 frequent-versus-rare direction, and comparison-table counts. PowerShell blocked the initial result-formatting method in constrained language mode; displaying the existing check dictionary directly confirmed all six True. Editor diagnostics reported no errors in the outline or ledger. These checks do not validate empirical calculations or resolve source conflicts.
+- Dependency: the main finding remains unsettled; prose and the Results synthesis require author input. No AI-generated positioning supplied.
+- Next decision: author edits, accepts, or redirects the bullet argument; evidence conflicts and positioning remain explicit even if the bullet structure is accepted.
+- Section status after: ai-bullets, human-touched: no for this proposal. The outline's section annotation remains ai-outline under its format contract; the ledger records the finer-grained bullet stage. Existing source Results remain unchanged.
+- Git: no commit created; explicit authorization remains absent.
+
+### 2026-10-07 - wb-paper-write - clarify - Results evidence reconciliation
+- Inputs: author instruction "resolve first"; Methods guide; export README, metadata, and structured JSON opening; table_07.csv, table_09.csv, table_15.csv; previously inspected main comparison and spending-category tables and figure; presentation production record.
+- Options offered previously: retain/edit evidence bullets or resolve source conflicts first. Human chose: "resolve first" (verbatim).
+- Action: traced source provenance and nearby annex corroboration. Prepared a documentary reconciliation separating internal count consistency from empirical validation; identified simulation-block denominators and a possible CV-definition issue. Did not inspect or alter restricted microdata or analytical code.
+- Output: wb-paper/reconciliation.md. Source manuscript, profile, guides, and existing evidence bullets unchanged; no count correction adopted as final without an author decision.
+- Local checks to run: sums of country-round and significant-comparison counts, starred round counts, round-specific listing, Table 6/Annex Table 7 block agreement, simulation denominators, and SE/mean match to reported CV.
+- Section status after: ai-bullets, human-touched: no for the proposal; source Results unchanged.
+- Git: no commit created; explicit authorization remains absent.
+
+### 2026-10-07 - wb-paper-write - clarify - reconciliation validation
+- Inputs: structured CSV checks of tables 5, 6 and Annex Tables 1, 3, 7.
+- Action: verified 19 country-rounds, 19 starred rounds, and 19 round-specific estimates; verified significance sums 8, 1, and 11; verified Table 6's matching 20-draw-per-country annex block and all simulation denominators. All 29 numeric CV values match SE/mean within 0.006 of displayed values.
+- Output: updated wb-paper/reconciliation.md with validation results and added reconciliation/CV flags to wb-paper/outline.md. Evidence bullets retain both disputed count versions pending the author decision; analytical sources unchanged.
+- Limits: documentary consistency only; no independent validation of p-values, error metrics, expenditure magnitudes, weighting, or survey estimators. A newer result vintage could supersede the internally consistent draft tables.
+- Next decision offered: adopt internally corroborated count corrections for this draft while retaining remaining holds, or defer all disputed values until newer verified outputs are supplied. No decision selected yet.
+- Section status after: ai-bullets, human-touched: no for the proposal; source Results unchanged.
+- Git: no commit created; explicit authorization remains absent.
+
+### 2026-10-07 - wb-paper-write - reconcile - author-adopted count corrections
+- Inputs: documentary reconciliation, its validated country sums and annex agreement, current working outline/profile, and author's option selection.
+- Options offered: A: adopt internally corroborated count corrections while retaining remaining holds; B: defer all disputed values until verified outputs are supplied.
+- Human chose: "A" (verbatim).
+- Action: adopted 19 analyzed country-rounds, 8/19 independent population-mean differences, 1/100 pooled population-mean differences, and 11/100 pooled drug-share differences in working materials. Clarified Table 6's 20-draw-per-country block. Updated reconciliation status, outline bullets and holds, and profile grounding/provenance; retained the history of original discrepancies.
+- Output: wb-paper/reconciliation.md, wb-paper/outline.md, wb-paper/profile.md, and this ledger. Source manuscript, tables, figures, analytical data, and guides unchanged.
+- Limits: author adoption settles documentary choices for this draft, not empirical validity. Error metrics, spending magnitudes, definitions, weights, inference procedures, and headline finding retain their existing holds.
+- Section status after: ai-bullets, human-touched: no for the AI-produced proposal; choosing counts is a human decision, not a substantive edit of the text. Source Results unchanged.
+- Git: no commit created; explicit authorization remains absent.
+
+### 2026-10-07 - wb-paper-write - clarify - author headline finding
+- Inputs: author's supplied main-finding sentence; current profile and outline; Table 3 (table_02.csv); prior spending-category evidence checks.
+- Human seed: "Frequent spending on health is not a rare event, and households incurring frequent spending episodes not only spend more often, but they also spend more on average. As a result, while frequent spenders do represent a small share of the population, they also represent a much larger share of health OOP spending." (verbatim, trailing whitespace omitted).
+- Action: recorded the seed in the profile and removed obsolete missing-headline dependencies from working materials. Distinguished author intent from verified evidence: Table 3 reports 54.9% frequent spenders in Nigeria, unlike the small shares elsewhere; higher-average-spending direction is supported but exact magnitudes differ; the total-spending-share claim remains unverified.
+- Output: updated profile, outline, reconciliation record, and this ledger. Source manuscript unchanged; no Results prose generated.
+- Next decision: offer two tightened variants from the human seed, with the concentration-focused version retaining an explicit evidence hold and the evidence-bounded version omitting the unverified concentration claim. No variant selected yet.
+- Validation: structured CSV parsing confirmed the five frequent-spender population shares and frequent-above-rare average OOP direction in all five countries; total-spending shares were not computed or verified.
+- Options offered: A: "Frequent spenders incur higher average OOP spending and account for a disproportionate share of total OOP. They are a small population group in four countries, but not in Nigeria." (total-spending-share statement remains an explicit author hold); B: "Households reporting health spending in multiple survey rounds spend more on average than those reporting spending in only one round. The prevalence of frequent spending varies substantially across countries." Neither variant changes the human seed until the author chooses; retain/edit the original is also allowed.
+- Section status after: ai-bullets, human-touched: no for the AI proposal; the headline seed itself is human-authored.
+- Git: no commit created; explicit authorization remains absent.
+
+### 2026-10-07 - wb-paper-write - draft - Results proposal with headline A
+- Inputs: author headline seed and option selection; selected spending-pattern-first outline and evidence bullets; profile and all guides; grounded output values and documentary reconciliation.
+- Options offered: A: concentration-focused headline with Nigeria exception and explicit evidence hold; B: supported average-spending/prevalence headline without the unverified concentration claim; author's own edits allowed.
+- Human chose: "A" (verbatim). Retain concentration claim provisionally, not as verified evidence.
+- Action: adopted the selected tightening in profile and working materials; drafted a separate Results proposal under the earlier direct-to-prose selection. Preserved source comments and adjacent author holds; omitted unreconciled error metrics and group/service magnitudes. No causal or policy-impact claim added.
+- Output: wb-paper/results-draft.md; updated profile, outline, reconciliation, and ledger. Original manuscript, figures, tables, analytical inputs, and guides unchanged.
+- Passage options: opening A leads with the selected spending/concentration claim; alternative B leads with the country pattern and then gives the same selected claim. A is provisionally displayed, not finally accepted; neither removes the concentration evidence hold.
+- Author holds: total-spending share; conflicting average amounts; incidence/spender definitions and weights; service and drug-share denominators; test and simulation interpretation; omitted error metrics. Values labeled CV not used as household dispersion.
+- Validation: editor diagnostics reported no errors in all five touched files. Structured CSV checks passed for all numerical groups in the prose: incidence examples, rounded drug shares, paired population means, frequent-spender population shares, comparison counts, and the pooled denominator. No obsolete missing-headline/awaiting-tightening flags remain in current working materials. Source agreement does not verify the underlying estimates or resolve the retained holds.
+- Section status after: ai-draft, human-touched: no for the new prose. Original Results remain unchanged. Author must substantively edit before the proposal is described as human-edited; any review must warn on the unedited AI status.
+- Git: no commit created; explicit authorization remains absent.
+
+### 2026-10-07 - wb-paper-write - revise - Results opening selection
+- Inputs: Results proposal and its two opening variants; author's selection.
+- Options offered: A: claim-first opening; B: country-pattern-first opening; author's blend or edits allowed.
+- Human chose: "A" (verbatim), selecting the claim-first opening already displayed in Results.
+- Action: retained the existing Results opening and all evidence flags; removed the unused alternative from the draft and updated outline/ledger decision state. No numerical or substantive Results claim changed.
+- Output: wb-paper/results-draft.md, wb-paper/outline.md, and this ledger. Source manuscript, empirical outputs, profile, and guides unchanged.
+- Limits: the concentration claim remains unverified and explicitly flagged. The author has selected a passage, not substantively edited the AI prose or validated its remaining evidence holds.
+- Section status after: ai-draft, human-touched: no for the proposal; source Results unchanged.
+- Git: no commit created; explicit authorization remains absent.
+
+### 2026-10-07 - wb-paper-write - reconcile - author reports editing complete
+- Inputs: author message "Done"; environment notification of changes to wb-paper/outline.md; current outline and Results proposal; git diff for those two files.
+- Action: inspected current text against the last assistant-produced version. The outline's Carries entry now says "Main finding remains unsettled" instead of describing the selected headline A. Preserved this non-assistant change; its intent is not assumed. No tracked diff was returned, so attribution relies on the edit notification and direct comparison with the preceding assistant output, not on a versioned human-edit diff.
+- Results prose: inspected proposal appears unchanged from the last assistant-produced version, including its author flags and AI-status note. Do not mark the prose human-edited solely because the author reported completion or changed the outline.
+- Output: this ledger entry only; outline, profile, Results proposal, sources, and evidence holds unchanged.
+- Open clarification: does the outline edit intentionally reopen the main-finding decision, or should selected headline A remain the working finding? Do not overwrite the edit or launch a review with an assumed answer.
+- Section status after: Results prose remains ai-draft, human-touched: no; outline has a non-assistant change pending clarification. This does not erase the author's prior headline and opening decisions.
+- Git: no commit created; explicit authorization remains absent.
+
+### 2026-10-07 - wb-paper-write - reconcile - retain headline A
+- Inputs: outline's conflicting Carries sentence and author's clarification.
+- Options offered: intentionally reopen the main-finding decision, or retain headline A as the working finding.
+- Human instruction: "Resolve to keep headline A" (verbatim).
+- Action: changed only the conflicting outline sentence to retain headline A, its Nigeria exception, and its concentration evidence hold. Resolved the preceding entry's open clarification; all other outline content preserved.
+- Output: wb-paper/outline.md and this ledger. Profile, Results prose, reconciliation findings, source manuscript, and analytical outputs unchanged.
+- Section status after: Results prose remains ai-draft, human-touched: no. Clarifying the headline does not verify the concentration claim or constitute substantive prose editing.
+- Git: no commit created; explicit authorization remains absent.
