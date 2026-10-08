@@ -1,0 +1,280 @@
+---
+title: "Ethiopia's Health Financing Outlook Under Declining External Aid, 2024–2030"
+author: "World Bank Group"
+date: "October 2026"
+date-format: "MMMM YYYY"
+format:
+  decdi-revealjs:
+    output-file: index.html
+    self-contained: true
+    css: styles.css
+    logo: "_extensions/decdi/logos/COLOR_WB_DEC.png"
+    footer: "DECDI | Ethiopia health financing outlook"
+---
+
+## Bottom line: health spending grows with income, not with fiscal space
+
+::: {.cards}
+::: {.card}
+**Spending follows GDP**
+CHE per capita rises with income, not with expanded fiscal space.
+:::
+::: {.card}
+**Pooled financing stays revenue-constrained**
+Domestic public financing improves, but low revenue limits how far it can expand.
+:::
+::: {.card}
+**Households fill the gap**
+DAH falls and domestic financing is insufficient, so OOP stays above 40% of CHE.
+:::
+::: {.card}
+**Binding constraints**
+Revenue mobilization first, health prioritization second.
+:::
+:::
+
+::: {.visual-note}
+**Notes:** CHE = current health expenditure; DAH = development assistance for health; OOP = out-of-pocket spending.
+:::
+
+::: {.notes}
+Original slide 2. The fourth card condenses: "Assuming stable health prioritization, the real limitation is the size of the fiscal envelope."
+The claim "OOP stays above 40%" holds in the projection for 2023, 2025 and 2026-2030; the 2024 projected share is 35.5% (see slide 5 notes).
+:::
+
+## Total health spending grows only because income grows
+
+:::: {.columns}
+
+::: {.column width="42%"}
+
+- Income elasticity of CHE per capita in Ethiopia, 2000–23: **0.63**
+- Consistent with global evidence\* for low-income settings
+- Applied to GDP projections, CHE rises from **US\$35 to US\$52** per person by 2030
+
+:::
+
+::: {.column width="58%" .columns-img}
+
+![](figures/che-per-capita-vs-gdp.png){fig-alt="Bar chart of projected CHE per capita 2023-2030 from 35 to 52 US dollars, with GDP per capita from 1,511 to 2,241 US dollars listed below each year."}
+
+:::
+
+::::
+
+::: {.visual-note}
+\* Fan & Savedoff (2014); Wagstaff et al. (1999).<br>
+**Source:** IMF World Economic Outlook; CHE projections prepared by the World Bank Group using the WHO Global Health Expenditure Database. Constant 2023 US\$.
+:::
+
+::: {.notes}
+Original slide 3. Chart redrawn from the values labelled on the original chart (no dual axis: GDP per capita is shown as a row of values).
+
+REVIEW FLAG: with elasticity 0.63, GDP per capita growth of 48% (1,511 to 2,241) implies CHE growth of about 28%, i.e. roughly US$45 from a US$35 base. The path shown reaches US$52 because it grows from US$42 in 2024: 42 x (2,241/1,592)^0.63 = 52. The 2023-24 step (35 to 42, +20%) is therefore a level shift in the projection rather than elasticity-driven growth. The headline "US$35 to US$52" is kept as in the source deck; confirm the 2023 base with the author.
+:::
+
+## GDP per capita rises 48%, but public health spending reaches only US\$20 per person
+
+<table class="decdi-table">
+<thead>
+<tr>
+<th>Year</th>
+<th>GDP per capita (US\$)</th>
+<th>× Revenue (GGR, % of GDP)</th>
+<th>× Spending-to-revenue ratio (GGE/GGR, %)</th>
+<th>× Health share of spending (domestic GHE, % of GGE)</th>
+<th>= Domestic GHE per capita (US\$)</th>
+</tr>
+</thead>
+<tbody>
+<tr><td>2023</td><td>1,511</td><td>8.2</td><td>131.6</td><td>5.7</td><td class="key">9</td></tr>
+<tr><td>2026</td><td>1,772</td><td>10.9</td><td>115.8</td><td>6.5</td><td class="key">15</td></tr>
+<tr><td>2030</td><td>2,241</td><td>12.0</td><td>112.9</td><td>6.5</td><td class="key">20</td></tr>
+</tbody>
+</table>
+
+::: {.visual-note}
+**Source:** IMF World Economic Outlook; WHO Global Health Expenditure Database. Prepared by the World Bank Group.<br>
+**Notes:** GGR = general government revenue; GGE = general government expenditure; GHE = government health expenditure. Per capita values in constant 2023 US\$. Revenue, spending and GDP projections from IMF WEO; the health share of spending is held at the 2020–22 average (6.5%). Full 2023–30 series in the appendix.
+:::
+
+::: {.notes}
+Original slide 4. Columns reordered to show the identity: GDP per capita x GGR/GDP x GGE/GGR x GHE/GGE = domestic GHE per capita (2023: 1,511 x 0.082 x 1.316 x 0.057 = 9.3).
+Original takeaway: gains in domestic government health spending remain modest in per capita terms unless health receives a larger share of the expenditure envelope. Low revenue collection limits how much public financing on health can expand.
+
+REVIEW FLAG: the domestic GHE per capita in this table is not fully consistent with slide 5 shares applied to slide 3 CHE: 2023: 21.9% x 35 = 7.7 (table: 9); 2025: 23.6% x 43 = 10.1 (table: 13). Confirm the source of each series.
+:::
+
+## As aid declines, households fill the gap
+
+:::: {.columns}
+
+::: {.column width="42%"}
+
+- DAH is projected to fall about 20% by 2030\*
+- In Ethiopia, DAH falls from US\$1.2 billion in 2023 to US\$963 million in 2030
+- Households, not government, fill the gap: OOP stays above 40% of CHE
+
+:::
+
+::: {.column width="58%" .columns-img}
+
+![](figures/financing-composition.png){fig-alt="Stacked bars of the projected composition of current health expenditure 2023-2030: domestic government share rises from 21.9% to 36.9%, external aid falls from 26.9% to 16.9%, and out-of-pocket stays around 41%."}
+
+:::
+
+::::
+
+::: {.visual-note}
+\* World Bank (2025), *At a Crossroads: Prospects for Government Health Financing Amidst Declining Aid*.<br>
+**Source:** WHO Global Health Expenditure Database; projections prepared by the World Bank Group.<br>
+**Notes:** Shares of current health expenditure. "Other" is the remainder (about 5%).
+:::
+
+::: {.notes}
+Original slide 5. Chart redrawn from the labelled shares; "Other" computed as 100 minus the three labelled shares.
+Pooled financing does not rise fast enough to reduce OOP dependence.
+
+REVIEW FLAGS: (1) the original text says the DAH decline over seven years is about US$241 million; US$1.2 billion minus US$963 million is about US$237 million, so the difference is left off the slide. (2) The 2024 column (OOP 35.5%, DAH 32.7%, domestic 26.7%) breaks the pattern of 2023 and 2025; this mirrors the 2023-24 step in the CHE projection on slide 3 and should be confirmed.
+:::
+
+## Domestic shares have stagnated in low- and lower-middle-income countries
+
+::: {.placeholder}
+[Insert chart: share of current health expenditure by income group, 2000–2023<br>
+(domestic government, out-of-pocket, external; four income-group panels)]
+:::
+
+::: {.visual-note}
+**Source:** Prepared by the World Bank Group.
+:::
+
+::: {.notes}
+Original slide 6. The existing image (911 x 546 px) is below the size required for a full-width visual, and the aggregation method behind the income-group averages is not documented; simple and weighted means from the HFGSG master did not reproduce it. Paste the original or a higher-resolution export here.
+Talking points from the original slide:
+- The health financing transition means progressive increases in domestic government health expenditure and a falling OOP share, which are required for universal health coverage.
+- The domestic government share of CHE has declined or stagnated in low- and lower-middle-income countries over two decades.
+- Health priority (health's share of government budgets) has also been flat, indicating low priority for health among finance ministries.
+- One in three LICs and LMICs, including Ethiopia, have the fiscal conditions to raise health's budget priority. (No source on the original slide.)
+:::
+
+## Binding constraint: tax revenue of about 4% of GDP is far below the 15% threshold
+
+![](figures/tax-vs-domestic-health-share.png){fig-alt="Two scatterplots of domestic government health expenditure as a share of CHE against tax revenue as a share of GDP for low-income and lower-middle-income countries; Ethiopia is highlighted at about 4% tax-to-GDP and 22% domestic share."}
+
+::: {.visual-note}
+**Source:** World Bank, World Development Indicators (2026).<br>
+**Notes:** Each point is a country, latest year available 2015–2023 (Ethiopia: 2023). Grey points are all other countries. Dashed line: 15% tax-to-GDP threshold for inclusive growth and human capital spending.
+:::
+
+::: {.notes}
+Original slide 7. Chart rebuilt from DATA/hfgsg-master-2026-06-29.csv (variables taxgdp and dompheche) because the original image had no axis labels; Ethiopia 2023 reads 3.9% and 21.9%.
+Increasing tax revenues is critical to increasing domestic government health expenditure; the original text cites a clear threshold of 15 percent tax-to-GDP for inclusive growth and human capital spending (no citation on the original slide).
+Labelled countries are the comparators used on the next slides. In the original chart Ghana sat at about 63% on the vertical axis; the master data give 47.9% for 2023.
+:::
+
+## Ethiopia's health budget share rose 0.9 pp in 2018–23; comparators are 3–4 pp higher
+
+![](figures/health-priority-gap.png){fig-alt="Horizontal bars: Ethiopia's own change in domestic GHE as a share of GGE 2018-23 is +0.92 pp; comparators Kenya, Philippines, Burkina Faso, Rwanda and Ghana sit +2.97 to +4.37 pp above Ethiopia's 2023 baseline."}
+
+::: {.visual-note}
+**Notes:** Domestic GHE as a share of GGE. Ethiopia's 2023 baseline is 5.7%; the comparator bars show each country's gap above that baseline. Selected reach and stretch comparators; benchmarks are directional, not entitlements.
+:::
+
+::: {.notes}
+Original slide 8 (benchmarks). Secondary constraint: relatively low health prioritization. Ethiopia's own change of +0.92 pp improved its position to near the LIC median.
+
+REVIEW FLAG: the original gives the reach-comparator range as 8.7-8.9% in one place and 8.5-8.8% in another; 5.7% plus +2.97 to +3.25 pp is 8.67-8.95%.
+:::
+
+## A phased ladder links higher health priority to revenue gains
+
+<table class="decdi-table ladder">
+<thead>
+<tr>
+<th>Step</th>
+<th>Domestic GHE, % of GGE</th>
+<th>Domestic GHE per capita (US\$)</th>
+<th style="text-align:left">Anchor</th>
+</tr>
+</thead>
+<tbody>
+<tr><td>Protect</td><td>≥ 5.7</td><td>≥ 6.49</td><td class="txt">Current level, above the LIC median</td></tr>
+<tr><td>Near term (1–2 years)</td><td>6.5–6.9</td><td>7.44–7.89</td><td class="txt">Toward the LIC 75th percentile (7.1%)</td></tr>
+<tr><td>Core (about 3 years)</td><td>8.5–8.8</td><td>9.72–10.07</td><td class="txt">Kenya, Philippines, Burkina Faso, Rwanda</td></tr>
+<tr><td>Stretch (beyond core)</td><td>10.1</td><td>11.50</td><td class="txt">Ghana</td></tr>
+</tbody>
+</table>
+
+::: {.visual-note}
+**Notes:** Preliminary. Static arithmetic on Ethiopia's 2023 fiscal envelope, where each +1 pp of GGE adds US\$1.14 per capita. Actual gains depend on real GGE growth, inflation and exchange rates.
+:::
+
+::: {.notes}
+Original slide 8 (incremental ladder of government health expenditure). Values as in the original.
+REVIEW FLAG: at US$1.14 per pp, 6.5% gives US$7.41 (slide: 7.44); the small differences likely reflect rounding of the per-pp value.
+:::
+
+## A phased increase in health priority may be feasible if linked to revenue gains and execution
+
+- **Protect** priority health services during fiscal adjustment
+- **Allocate** a transparent, fiscally sustainable share of incremental budget space to a costed set of health priorities as domestic revenue improves
+- **Back** each increase with budget credibility, execution monitoring, and reporting of service-delivery results
+
+::: {.visual-note}
+**Notes:** The decomposition and projections are descriptive accounting, not causal estimates. OOP and household financial protection are not the same measure; low OOP can coexist with unmet need.
+:::
+
+::: {.notes}
+Original slide 8, closing text. The note under the bullets is added context consistent with the project rules (AGENTS.md); remove if not wanted.
+:::
+
+## Thank you {#thank-you}
+
+Questions / discussion.
+
+# Appendix {background-color="#002A4F"}
+
+## A1. Full projection table, 2023–2030
+
+<table class="decdi-table">
+<thead>
+<tr>
+<th>Year</th>
+<th>Domestic GHE, % of GGE</th>
+<th>GGE/GGR ratio (%)</th>
+<th>GGR, % of GDP</th>
+<th>GDP per capita (US\$)</th>
+<th>Domestic GHE per capita (US\$)</th>
+</tr>
+</thead>
+<tbody>
+<tr><td>2023</td><td>5.7</td><td>131.6</td><td>8.2</td><td>1,511</td><td>9</td></tr>
+<tr><td>2024</td><td>6.5</td><td>126.3</td><td>7.5</td><td>1,592</td><td>10</td></tr>
+<tr><td>2025</td><td>6.5</td><td>114.8</td><td>10.5</td><td>1,680</td><td>13</td></tr>
+<tr><td>2026</td><td>6.5</td><td>115.8</td><td>10.9</td><td>1,772</td><td>15</td></tr>
+<tr><td>2027</td><td>6.5</td><td>115.6</td><td>11.2</td><td>1,878</td><td>16</td></tr>
+<tr><td>2028</td><td>6.5</td><td>115.2</td><td>11.5</td><td>1,997</td><td>17</td></tr>
+<tr><td>2029</td><td>6.5</td><td>113.1</td><td>11.8</td><td>2,118</td><td>18</td></tr>
+<tr><td>2030</td><td>6.5</td><td>112.9</td><td>12.0</td><td>2,241</td><td>20</td></tr>
+</tbody>
+</table>
+
+::: {.visual-note}
+**Source:** Prepared by the World Bank Group using data from IMF World Economic Outlook and WHO Global Health Expenditure Database.<br>
+**Notes:** GGR = general government revenue; GGE = general government expenditure; GHE = government health expenditure. Per capita values in constant 2023 US\$. Domestic GHE as a share of GGE is held at the 2020–22 average from 2024.
+:::
+
+## A2. Methods and assumptions
+
+- **CHE per capita:** income elasticity of 0.63 (2000–23) applied to IMF WEO GDP per capita projections, constant 2023 US\$
+- **Domestic GHE per capita:** GDP per capita × GGR/GDP × GGE/GGR × domestic GHE/GGE; the last ratio is held at its 2020–22 average
+- **Ladder:** static arithmetic on Ethiopia's 2023 fiscal envelope; each +1 pp of GGE adds US\$1.14 per capita; benchmarks are directional, not entitlements
+
+## A3. Data sources and vintages
+
+- IMF World Economic Outlook (vintage not stated in the source deck)
+- WHO Global Health Expenditure Database
+- World Bank, World Development Indicators (2026): tax-to-GDP; slide 7 computed from the HFGSG master dataset, 2026-06-29 release
+- World Bank (2025), *At a Crossroads: Prospects for Government Health Financing Amidst Declining Aid*
+- Fan & Savedoff (2014); Wagstaff et al. (1999)
