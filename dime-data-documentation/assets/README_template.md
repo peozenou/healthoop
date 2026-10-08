@@ -1,17 +1,15 @@
-# Dataset documentation
-Status: draft / validated / analysis ready (select with evidence)
-## Scope and purpose
+# Project dataset documentation
+## Purpose and status
 ## Classification and permitted processing
-## Canonical input and checksum
-## Release labels, vintages and revision conflicts
-## Grain, keys, geography and classifications
-## Source registry and access/redistribution conditions
-## Variable dictionary and research contract
-## Missing values, zeros, gaps and observation status
-## Construction history and unavailable upstream code
-## Executed QA, reconciliation and limitations
-## Proposed and approved sample rules
-## Open blockers and decision log
-## AI-use record and downstream-agent constraints
-## Reproduction instructions, environment and run logs
-## Submission handoff: official README/DAS, exhibit map, clean rerun and verification
+## Master baseline dependency and input hashes
+## Release labels, vintages and conflicts
+## Grain, keys and geography
+## Source registry and access conditions
+## Variable dictionary and approved project contract
+## Monetary units, price bases and conversion methods
+## Missingness, zeros, gaps and observation status
+## Construction lineage and executed QA
+## Sample-flow and survey linkage
+## Open blockers and approvals
+## AI context and reproduction instructions
+## Submission handoff: README/DAS, exhibit map, clean rerun and verification

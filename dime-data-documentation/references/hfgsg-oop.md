@@ -1,41 +1,29 @@
-# HFGSG / OOP research profile
-Custom research safeguards, not official standards. Prepared 2026-10-07.
+# HFGSG OOP project profile
+## Purpose
+Document research inputs for complementary household-resource and health-financing decompositions, not estimate production models. Read the master baseline first; keep this profile as a project overlay. The OOP_Decomposition_Full_Research_Proposal.pdf is a draft design, not proof of data validity.
 
-## Evidence already retrieved (not a fresh dataset audit)
-HFGSG_Master_Dataset_Metadata_Guide_v1.docx, sections 1, 6 and 10, reports a country-year panel keyed by wbcode and year and explicitly warns that the presentation and reviewed distributions differ in release labels, dimensions and terminal years. Recompute on the chosen input; do not inherit reported counts as verified results.
-The guide documents oopche (% CHE), ooppc_usd (current US$ per capita), chegdp (% GDP), chepc_usd (current US$ per capita), ngdpc_usd (current US$), and pop_total (persons). These mappings remain subject to checking the chosen file and codebook.
-OOP_Decomposition_Full_Research_Proposal.pdf, sections 3, 4, 6.1 and 14, proposes complementary household-resource and health-financing decompositions, coherent real-price treatment, vintage-aware inputs and a survey-year linkage. It is a draft research proposal, not proof of data validity.
+## Candidate variable contract
+Locate OOP: oop_lcu, oop_usd, ooppc_usd, oopche, cooppc_lcu, cooppc_usd.
+Locate CHE: che_lcu, che_usd, chepc_usd, chegdp, cchepc_lcu, cchepc_usd.
+Locate GDP: ngdp_lcu_ghed, ngdp_lcu, ngdpc_usd_ghed, ngdpc_usd, cgdp_lcu_ghed, cgdpc_usd_ghed, cgdp_lcu23, cgdpc_usd23.
+Locate consumption: consumption_lcu_ghed, consumption_lcu, consumption_usd, consumptiongdp, consumption_lcu23, consumption_usd23.
+Locate population: pop_ghed, pop_total. Locate prices: gdp_deflator_ghed, gdp_deflator.
+Locate hardship: fh40_uhc and components; keep legacy cata10_gmr/cata25_gmr definitions distinct. Locate service coverage by exact codebook definition.
+These are candidates, not approved substitutions. Confirm presence, labels, exact source, scale, denominator and vintage. Verify consumption's household/NPISH boundary and OOP inclusion. Confirm financing-scheme versus revenue classification; do not mix them.
 
-## Candidate series to locate, not pre-approved mappings
-OOP: oop_lcu, oop_usd, ooppc_usd, oopche.
-CHE: che_lcu, che_usd, chepc_usd, chegdp.
-GDP: ngdp_lcu_ghed, ngdp_lcu, ngdpc_usd_ghed, ngdpc_usd.
-Consumption: consumption_lcu_ghed, consumption_lcu, consumption_usd, consumptiongdp.
-Population: pop_ghed, pop_total.
-Prices: gdp_deflator_ghed, gdp_deflator; documented constant-price alternatives if present.
-Hardship: fh40_uhc and its component candidates; legacy cata10_gmr/cata25_gmr must remain distinct.
-Service coverage: locate by exact codebook definition, not thematic name matching.
-For each candidate confirm presence, source series, unit scale, definition and vintage. Never substitute population series or GDP sources silently. Verify whether consumption includes NPISH and whether it includes OOP. Verify health-account classification of OOP and CHE; do not confuse financing schemes with revenue classifications.
-
-## Accounting QA specification
-Document these proposed nominal identities using compatible totals and population:
-OOP per capita = (OOP / C) * (C / GDP) * (GDP / population).
+## Accounting QA
+Proposed nominal identities:
+OOP per capita = (OOP / consumption) * (consumption / GDP) * (GDP / population).
 OOP per capita = (OOP / CHE) * (CHE / GDP) * (GDP / population).
-Convert percentages to fractions explicitly. Record multipliers for monetary totals and population independently; derive per-capita scaling from documented units, never names.
-For real analysis, approve one coherent price convention. Nominal shares times GDP per capita deflated by the selected common index reconstruct OOP per capita deflated by that same index. Do not mix nominal shares with independently rebased real series without explaining the implied estimand. GDP-deflated expenditure is not automatically a health-service volume measure.
-Record absolute and relative reconciliation differences, positivity eligibility, and tolerances approved before production decomposition. Test separately against independently reported per-capita levels/shares where available. Closure of ratios derived from the same totals is a code check, not independent validation of those totals.
-Do not run LMDI here. Prepare later tests for equal endpoints, zeros, negative inputs, gaps, chained versus endpoint conventions and near-zero net-change reporting. No arbitrary epsilon substitution.
-Do not add the two decompositions: they are alternative allocations of the same change. Accounting contributions are not causal effects. Aggregate OOP/C is not the mean household budget share or a hardship-incidence indicator.
+Use compatible totals and denominator units. Convert percentages explicitly. Verify scale factors from labels; do not assume population is persons or monetary totals are units. Report independent-source reconciliation separately from identities using ratios constructed from the same inputs.
+For real analysis approve one coherent price convention. Nominal shares multiplied by GDP per capita deflated by a common index reconstruct OOP per capita deflated by that same index. Do not assume independently rebased real components close exactly. GDP-deflated expenditure is not automatically a health-service volume measure. Document constant 2023 construction methods before use.
+Record absolute/relative wedges, positivity eligibility and tolerances approved before decomposition. Do not run LMDI here. Prepare later tests for equal endpoints, zeros, negatives, gaps, chained versus endpoint conventions and near-zero net change; prohibit arbitrary epsilon replacement.
+Never add the two decompositions: they allocate the same change differently. Accounting contributions are not causal effects. Aggregate OOP/consumption is not the mean household budget share or hardship incidence.
 
-## Sample and linkage contract
-No automatic historical cutoff. Derive coverage for each required series and distinguish observed, estimated, projected, imputed and unknown status. Record proposed versus approved inclusion rules. Country aggregates must be identified before country-level analysis. Preserve country-code changes and classification vintages.
-For hardship linkage retain survey identifier, survey/reference year, definition version, denominator, recall period, weighting, uncertainty if available, matched macro year, matching distance and duplicate-survey handling. No silent nearest-year merge or interpolation. Missing survey metadata is an issue, not inferred from the indicator label. Keep service coverage as contextual evidence, not a direct measure of forgone care.
-Global summaries need an approved common monetary basis and weighting convention; country-specific constant LCU levels cannot be added across countries.
+## Sample and survey linkage
+Do not impose a historical cutoff or carry draft sample counts forward. Establish coverage/status for each required variable; retain observed, estimated, projected, imputed and unknown statuses. Identify aggregate economies and code/classification changes. Record proposed versus approved sample rules and attrition reasons.
+For hardship linkage retain survey identifier/year, definition version, denominator, recall period, weights, uncertainty when available, matched macro year, distance and duplicate-survey rule. No silent nearest-year merge or interpolation. Service coverage is contextual evidence, not a direct measure of forgone care.
+Global summaries require an approved common monetary basis and weights. Preserve zero/missing distinctions and document sensitivity choices separately.
 
-## Immediate unresolved intake
-- Canonical dataset copy and release to freeze.
-- Classification and permission for value-level AI processing.
-- Source vintages, status flags, missing codes and upstream construction code.
-- Consumption definition/unit scale and price convention.
-- QA tolerances, historical sample and survey-matching rule.
-- Redistribution rights and intended submission route.
+## Unresolved decisions
+Canonical input and permissions; source vintages/status; consumption scale and definition; price/PPP/deflator convention and construction code; QA tolerances; sample/aggregation rules; survey matching; rights and submission route. Record approval before changing readiness status.
