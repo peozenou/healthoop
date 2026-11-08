@@ -14,4 +14,4 @@
 
 **Conclusions.** The two approaches answer complementary policy questions. The macro elasticity shows whether health financing systems absorb income growth through pooled funding or pass it on to households. The micro elasticities show where financial protection is weakest within countries. Together they give policymakers a clearer basis for anticipating OOP trends and targeting financial protection.
 
-*Word count (Background through Conclusions, excluding the Results placeholder): about 315.*
+*Word count (Background through Conclusions, excluding the Results placeholder): about 280.*
